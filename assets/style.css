@@ -1,0 +1,19 @@
+@font-face{font-family:Lora;font-weight:400 700;src:url(Lora-Variable.ttf) format("truetype");font-display:swap}
+:root{--ink:#1B1611;--paper:#F3E9D2;--red:#8C2F1E;--wood:#2a1f15}
+*{box-sizing:border-box}
+html{background:radial-gradient(ellipse at 50% 30%,#4a3523 0%,var(--wood) 55%,var(--ink) 100%) fixed;min-height:100%}
+body{margin:0;font-family:Lora,Georgia,serif;color:var(--ink);line-height:1.6;padding:48px 16px}
+main{max-width:720px;margin:0 auto;background:var(--paper);border:3px solid var(--ink);border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.6);padding:40px 44px}
+header{text-align:center}
+header img{width:128px;height:128px;border-radius:12px;border:2px solid var(--ink)}
+h1{margin:16px 0 0;font-size:2.6rem;letter-spacing:2px;line-height:1.1}
+.rule{width:60%;height:4px;background:var(--red);margin:18px auto}
+.tag{margin:0;color:var(--red);font-weight:600;font-size:1.15rem}
+h2{margin:32px 0 6px;font-size:1.25rem;color:var(--red)}
+p,li{font-size:1.05rem}
+a{color:var(--red)}
+.links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:28px 0 8px;padding:0;list-style:none}
+.links a{display:inline-block;padding:8px 18px;border:2px solid var(--ink);border-radius:6px;color:var(--ink);text-decoration:none;font-weight:700;background:#fbf5e6}
+.links a:hover{background:var(--ink);color:var(--paper)}
+footer{margin-top:36px;padding-top:16px;border-top:1px solid rgba(27,22,17,.25);font-size:.9rem;text-align:center}
+@media (max-width:560px){main{padding:28px 22px}h1{font-size:2rem}}
